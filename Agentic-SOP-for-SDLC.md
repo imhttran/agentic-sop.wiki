@@ -1,5 +1,5 @@
 Welcome to the agentic-sop wiki!
-# Agentic SOP
+# [Agentic SOP](https://imhttran.github.io/sde/)
 
 SOP is a local-first orchestrator that runs a software development lifecycle with AI agents. Agents write the plans, code, tests and reviews. SOP decides what's allowed to happen next.
 
